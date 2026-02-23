@@ -1,0 +1,3030 @@
+{
+  "version": "2.6",
+  "children": [
+    {
+      "type": "frame",
+      "id": "qTLnF",
+      "name": "Signal Asset Tracker",
+      "width": 1440,
+      "fill": "#F5F5F0",
+      "layout": "vertical",
+      "x": 0,
+      "y": 0,
+      "children": [
+        {
+          "type": "frame",
+          "id": "pYQeJ",
+          "name": "loginPage",
+          "width": "fill_container",
+          "height": 900,
+          "fill": "#F5F5F0",
+          "layout": "vertical",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "TwEon",
+              "name": "loginSpacer1",
+              "height": 160,
+              "width": "fill_container",
+              "children": []
+            },
+            {
+              "type": "frame",
+              "id": "WTIrc",
+              "name": "loginCenter",
+              "layout": "vertical",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "pMdxl",
+                  "name": "emblem",
+                  "width": 80,
+                  "height": 80,
+                  "fill": "#2E7D32",
+                  "cornerRadius": 40,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uQ1YC",
+                      "name": "emblemText",
+                      "fill": "#FFFFFF",
+                      "content": "СЗ",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "900"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "8nZYF",
+                  "name": "titleBlock",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VCTx3",
+                      "name": "loginTitle",
+                      "fill": "#1A1A1A",
+                      "content": "Система обліку майна",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "t5RSx",
+                      "name": "loginSubtitle",
+                      "fill": "#666666",
+                      "content": "Вузол зв'язку",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "400"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GTrql",
+                  "name": "loginForm",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rp4Px",
+                      "name": "loginField",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "width": 360,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nkpso",
+                          "name": "loginLabel",
+                          "fill": "#1A1A1A",
+                          "content": "Логін",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "2lZGT",
+                          "name": "loginInput",
+                          "width": 360,
+                          "height": 48,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 8,
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "alignItems": "center",
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#DDDDDD"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RuqGP",
+                              "name": "loginPlaceholder",
+                              "fill": "#AAAAAA",
+                              "content": "Введіть логін",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "400"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kTSiS",
+                      "name": "passField",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "width": 360,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bHNhE",
+                          "name": "passLabel",
+                          "fill": "#1A1A1A",
+                          "content": "Пароль",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "aMZyZ",
+                          "name": "passInput",
+                          "width": 360,
+                          "height": 48,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 8,
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "alignItems": "center",
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#DDDDDD"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SpKfg",
+                              "name": "passPlaceholder",
+                              "fill": "#AAAAAA",
+                              "content": "Введіть пароль",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "400"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "v2nA3",
+                      "name": "loginBtn",
+                      "width": 360,
+                      "height": 48,
+                      "fill": "#2E7D32",
+                      "cornerRadius": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kRVm1",
+                          "name": "loginBtnText",
+                          "fill": "#FFFFFF",
+                          "content": "Увійти",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "5nHu7",
+              "name": "loginSpacer2",
+              "width": "fill_container",
+              "height": "fill_container",
+              "children": []
+            },
+            {
+              "type": "frame",
+              "id": "Dx0sZ",
+              "name": "footerRow",
+              "width": "fill_container",
+              "height": 60,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "CWpNe",
+                  "name": "footerText",
+                  "fill": "#666666",
+                  "content": "Signal Asset Tracker v1.0",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "400"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "vRyrf",
+          "name": "catalogPage",
+          "width": "fill_container",
+          "height": 900,
+          "fill": "#F5F5F0",
+          "children": [
+            {
+              "type": "frame",
+              "id": "aX86Z",
+              "name": "sidebar",
+              "width": 250,
+              "height": "fill_container",
+              "fill": "#1B5E20",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "wICuj",
+                  "name": "sidebarLogo",
+                  "width": "fill_container",
+                  "height": 64,
+                  "padding": [
+                    0,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ti5bI",
+                      "name": "logoSAT",
+                      "fill": "#FFFFFF",
+                      "content": "SAT",
+                      "fontFamily": "Inter",
+                      "fontSize": 24,
+                      "fontWeight": "800",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "STAP1",
+                  "name": "sidebarSep1",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#2E7D32",
+                  "children": []
+                },
+                {
+                  "type": "frame",
+                  "id": "x1p4Q",
+                  "name": "sidebarNav",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "width": "fill_container",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "9gWhC",
+                      "name": "navItem_0",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "fill": "#2E7D32",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "yXqpn",
+                          "name": "navIcon_0",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "package",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gfrA5",
+                          "name": "navLabel_0",
+                          "fill": "#FFFFFF",
+                          "content": "Каталог майна",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "5qw10",
+                      "name": "navItem_1",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "ZSAco",
+                          "name": "navIcon_1",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "users",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "TuZV5",
+                          "name": "navLabel_1",
+                          "fill": "#FFFFFF",
+                          "content": "Особовий склад",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XQvyj",
+                      "name": "navItem_2",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "eZh6y",
+                          "name": "navIcon_2",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "briefcase",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "nl79W",
+                          "name": "navLabel_2",
+                          "fill": "#FFFFFF",
+                          "content": "Посади",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "j773U",
+                      "name": "navItem_3",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "pDE28",
+                          "name": "navIcon_3",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "tag",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "7xijw",
+                          "name": "navLabel_3",
+                          "fill": "#FFFFFF",
+                          "content": "Категорії",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Gi1ph",
+                      "name": "navItem_4",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "jWPRl",
+                          "name": "navIcon_4",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "upload",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ctDOt",
+                          "name": "navLabel_4",
+                          "fill": "#FFFFFF",
+                          "content": "Імпорт",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y3gTM",
+                      "name": "navItem_5",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "fKNtS",
+                          "name": "navIcon_5",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "scroll-text",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZRalW",
+                          "name": "navLabel_5",
+                          "fill": "#FFFFFF",
+                          "content": "Журнал дій",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BqNtD",
+                      "name": "navItem_6",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "s4FMU",
+                          "name": "navIcon_6",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "user-cog",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "T8yNM",
+                          "name": "navLabel_6",
+                          "fill": "#FFFFFF",
+                          "content": "Користувачі",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XTXOm",
+                  "name": "sidebarGrow",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "children": []
+                },
+                {
+                  "type": "frame",
+                  "id": "JEHUD",
+                  "name": "sidebarSep2",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#2E7D32",
+                  "children": []
+                },
+                {
+                  "type": "frame",
+                  "id": "EzjjG",
+                  "name": "sidebarUser",
+                  "width": "fill_container",
+                  "height": 60,
+                  "padding": [
+                    0,
+                    24
+                  ],
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "wGdSx",
+                      "name": "userAvIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "user",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LnnG7",
+                      "name": "userInfo",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Roqp9",
+                          "name": "userName",
+                          "fill": "#FFFFFF",
+                          "content": "Адміністратор",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "9mExK",
+                          "name": "userLogout",
+                          "fill": "#AAAAAA",
+                          "content": "Вийти",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "JY7J3",
+              "name": "catContent",
+              "width": "fill_container",
+              "fill": "#F5F5F0",
+              "layout": "vertical",
+              "padding": 32,
+              "gap": 20,
+              "height": "fill_container",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "93ko6",
+                  "name": "catHeader",
+                  "width": "fill_container",
+                  "height": 60,
+                  "padding": [
+                    0,
+                    32
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "x8LKc",
+                      "name": "catTitle",
+                      "fill": "#1A1A1A",
+                      "content": "Каталог майна",
+                      "fontFamily": "Inter",
+                      "fontSize": 24,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "m8sQa",
+                      "name": "hdrSpacer",
+                      "width": "fill_container",
+                      "children": []
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HKc2s",
+                      "name": "btnGroup",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "tidz4",
+                          "name": "xlsxBtn",
+                          "height": 36,
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "gap": 6,
+                          "cornerRadius": 6,
+                          "alignItems": "center",
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#2E7D32"
+                          },
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "ad5qu",
+                              "name": "xlsxIcon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "file-spreadsheet",
+                              "iconFontFamily": "lucide",
+                              "fill": "#2E7D32"
+                            },
+                            {
+                              "type": "text",
+                              "id": "MT7kp",
+                              "name": "xlsxText",
+                              "fill": "#2E7D32",
+                              "content": "XLSX",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "SZYUI",
+                          "name": "docxBtn",
+                          "height": 36,
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "gap": 6,
+                          "cornerRadius": 6,
+                          "alignItems": "center",
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#1976D2"
+                          },
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "SYtNc",
+                              "name": "docxIcon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "file-text",
+                              "iconFontFamily": "lucide",
+                              "fill": "#1976D2"
+                            },
+                            {
+                              "type": "text",
+                              "id": "vMgpy",
+                              "name": "docxText",
+                              "fill": "#1976D2",
+                              "content": "DOCX",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Jat2W",
+                          "name": "addBtn",
+                          "height": 36,
+                          "padding": [
+                            0,
+                            16
+                          ],
+                          "gap": 6,
+                          "fill": "#2E7D32",
+                          "cornerRadius": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "5r0KB",
+                              "name": "addIcon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "plus",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            },
+                            {
+                              "type": "text",
+                              "id": "VaUOy",
+                              "name": "addText",
+                              "fill": "#FFFFFF",
+                              "content": "Додати майно",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KaPGw",
+                  "name": "filterBar",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 8,
+                  "padding": 16,
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "bWAVS",
+                      "name": "searchInput",
+                      "width": 360,
+                      "height": 40,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 6,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "gap": 8,
+                      "alignItems": "center",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#DDDDDD"
+                      },
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "9ovRh",
+                          "name": "searchIc",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "search",
+                          "iconFontFamily": "lucide",
+                          "fill": "#666666"
+                        },
+                        {
+                          "type": "text",
+                          "id": "RVy5Y",
+                          "name": "searchPh",
+                          "fill": "#AAAAAA",
+                          "content": "Пошук за назвою або серійним номером...",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iJGog",
+                      "name": "catDropdown",
+                      "width": 180,
+                      "height": 40,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 6,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "justifyContent": "space_between",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#DDDDDD"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ckQ6H",
+                          "name": "catDdText",
+                          "fill": "#666666",
+                          "content": "Категорія",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "CQq4d",
+                          "name": "catDdIc",
+                          "width": 14,
+                          "height": 14,
+                          "iconFontName": "chevron-down",
+                          "iconFontFamily": "lucide",
+                          "fill": "#666666"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yG5gP",
+                      "name": "condDropdown",
+                      "width": 160,
+                      "height": 40,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 6,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "justifyContent": "space_between",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#DDDDDD"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "V5KU7",
+                          "name": "condDdText",
+                          "fill": "#666666",
+                          "content": "Стан",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "A4E6p",
+                          "name": "condDdIc",
+                          "width": 14,
+                          "height": 14,
+                          "iconFontName": "chevron-down",
+                          "iconFontFamily": "lucide",
+                          "fill": "#666666"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JbYaK",
+                      "name": "tagsDropdown",
+                      "width": 160,
+                      "height": 40,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 6,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "justifyContent": "space_between",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#DDDDDD"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "0kt3x",
+                          "name": "tagsDdText",
+                          "fill": "#666666",
+                          "content": "Теги",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "uJzLr",
+                          "name": "tagsDdIc",
+                          "width": 14,
+                          "height": 14,
+                          "iconFontName": "chevron-down",
+                          "iconFontFamily": "lucide",
+                          "fill": "#666666"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Emf3p",
+                  "name": "dataTable",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 8,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "eilDq",
+                      "name": "tableHeader",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#F0F0F0",
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GKj4m",
+                          "name": "th1",
+                          "fill": "#666666",
+                          "content": "Найменування",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dtoFp",
+                          "name": "th2",
+                          "fill": "#666666",
+                          "content": "Серійний / Інв.",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PNytU",
+                          "name": "th3",
+                          "fill": "#666666",
+                          "content": "Категорія",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "EmVo4",
+                          "name": "th4",
+                          "fill": "#666666",
+                          "content": "Кількість",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kKFex",
+                          "name": "th5",
+                          "fill": "#666666",
+                          "content": "Стан",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "sRT11",
+                          "name": "th6",
+                          "fill": "#666666",
+                          "content": "Закріплено за",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "EgppQ",
+                          "name": "th7",
+                          "fill": "#666666",
+                          "content": "Дії",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cCm5d",
+                      "name": "row0",
+                      "width": "fill_container",
+                      "height": 52,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#EEEEEE"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "fBg3s",
+                          "name": "r0c1",
+                          "fill": "#1A1A1A",
+                          "content": "Радіостанція Р-173М",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Tc2H5",
+                          "name": "r0c2",
+                          "fill": "#666666",
+                          "content": "SN-0473 / ІН-2024-001",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kJwPu",
+                          "name": "r0c3",
+                          "fill": "#666666",
+                          "content": "Засоби зв'язку",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "RHnZ6",
+                          "name": "r0c4",
+                          "fill": "#1A1A1A",
+                          "content": "1 шт",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DiSXJ",
+                          "name": "r0st",
+                          "fill": "#4CAF50",
+                          "cornerRadius": 4,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QBd5u",
+                              "name": "r0stT",
+                              "fill": "#FFFFFF",
+                              "content": "Справний",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "yGQ9w",
+                          "name": "r0c6",
+                          "fill": "#1A1A1A",
+                          "content": "ст. сержант Петренко О.І.",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Vpnu8",
+                          "name": "r0act",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "LW3Xf",
+                              "name": "r0acteye",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "eye",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "9mozQ",
+                              "name": "r0actpen",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "pencil",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "Ca88I",
+                              "name": "r0actarr",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "arrow-right-left",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AkdGS",
+                      "name": "row1",
+                      "width": "fill_container",
+                      "height": 52,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#EEEEEE"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "q8C7G",
+                          "name": "r1c1",
+                          "fill": "#1A1A1A",
+                          "content": "Кабель П-274М (500м)",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "VnjvS",
+                          "name": "r1c2",
+                          "fill": "#666666",
+                          "content": "— / ІН-2024-015",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "c0SEO",
+                          "name": "r1c3",
+                          "fill": "#666666",
+                          "content": "Кабельне майно",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "M3TQ9",
+                          "name": "r1c4",
+                          "fill": "#1A1A1A",
+                          "content": "2 бух",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZUU1K",
+                          "name": "r1st",
+                          "fill": "#4CAF50",
+                          "cornerRadius": 4,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "UjUqB",
+                              "name": "r1stT",
+                              "fill": "#FFFFFF",
+                              "content": "Справний",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qtmu3",
+                          "name": "r1c6",
+                          "fill": "#1A1A1A",
+                          "content": "На складі",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "N72FJ",
+                          "name": "r1act",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "TGMuK",
+                              "name": "r1acteye",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "eye",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "xuUed",
+                              "name": "r1actpen",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "pencil",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "dubi0",
+                              "name": "r1actarr",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "arrow-right-left",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            }
+                          ]
+                        }
+                      ],
+                      "fill": "#FAFAF8"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KUNXr",
+                      "name": "row2",
+                      "width": "fill_container",
+                      "height": 52,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#EEEEEE"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "6MZ82",
+                          "name": "r2c1",
+                          "fill": "#1A1A1A",
+                          "content": "Телефон ТА-57",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "noAue",
+                          "name": "r2c2",
+                          "fill": "#666666",
+                          "content": "SN-1205 / ІН-2024-022",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "F904m",
+                          "name": "r2c3",
+                          "fill": "#666666",
+                          "content": "Засоби зв'язку",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "EYD4M",
+                          "name": "r2c4",
+                          "fill": "#1A1A1A",
+                          "content": "1 шт",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bAqMY",
+                          "name": "r2st",
+                          "fill": "#FF9800",
+                          "cornerRadius": 4,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "2aOGD",
+                              "name": "r2stT",
+                              "fill": "#FFFFFF",
+                              "content": "Обм. справний",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "9XDud",
+                          "name": "r2c6",
+                          "fill": "#1A1A1A",
+                          "content": "мол. сержант Коваль Д.В.",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "7irCc",
+                          "name": "r2act",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "JSHKa",
+                              "name": "r2acteye",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "eye",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "GHzi1",
+                              "name": "r2actpen",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "pencil",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "dcjBr",
+                              "name": "r2actarr",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "arrow-right-left",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UIjaL",
+                      "name": "row3",
+                      "width": "fill_container",
+                      "height": 52,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#EEEEEE"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SPS4L",
+                          "name": "r3c1",
+                          "fill": "#1A1A1A",
+                          "content": "Генератор бензиновий АБ-4",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "uEDZ0",
+                          "name": "r3c2",
+                          "fill": "#666666",
+                          "content": "SN-8891 / ІН-2024-033",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "iHZQr",
+                          "name": "r3c3",
+                          "fill": "#666666",
+                          "content": "Електрообладнання",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "hyQMU",
+                          "name": "r3c4",
+                          "fill": "#1A1A1A",
+                          "content": "1 шт",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "w6sRD",
+                          "name": "r3st",
+                          "fill": "#F44336",
+                          "cornerRadius": 4,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "2mJYi",
+                              "name": "r3stT",
+                              "fill": "#FFFFFF",
+                              "content": "Несправний",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "wOQM3",
+                          "name": "r3c6",
+                          "fill": "#1A1A1A",
+                          "content": "На складі",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GZCJb",
+                          "name": "r3act",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "Q5iRX",
+                              "name": "r3acteye",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "eye",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "38CdL",
+                              "name": "r3actpen",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "pencil",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "etv9m",
+                              "name": "r3actarr",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "arrow-right-left",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            }
+                          ]
+                        }
+                      ],
+                      "fill": "#FAFAF8"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "g6pUB",
+                      "name": "row4",
+                      "width": "fill_container",
+                      "height": 52,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#EEEEEE"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "UOuIt",
+                          "name": "r4c1",
+                          "fill": "#1A1A1A",
+                          "content": "Антена штирова АШ-4",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BQvWD",
+                          "name": "r4c2",
+                          "fill": "#666666",
+                          "content": "SN-0102 / ІН-2024-044",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "P2UgQ",
+                          "name": "r4c3",
+                          "fill": "#666666",
+                          "content": "Антенне майно",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Onejh",
+                          "name": "r4c4",
+                          "fill": "#1A1A1A",
+                          "content": "4 шт",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ujGUO",
+                          "name": "r4st",
+                          "fill": "#4CAF50",
+                          "cornerRadius": 4,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jviBF",
+                              "name": "r4stT",
+                              "fill": "#FFFFFF",
+                              "content": "Справний",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "mrM1n",
+                          "name": "r4c6",
+                          "fill": "#1A1A1A",
+                          "content": "рядовий Мельник А.С.",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ErcYd",
+                          "name": "r4act",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "esiu1",
+                              "name": "r4acteye",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "eye",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "POWww",
+                              "name": "r4actpen",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "pencil",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "Fc6T1",
+                              "name": "r4actarr",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "arrow-right-left",
+                              "iconFontFamily": "lucide",
+                              "fill": "#666666"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "3Xfnp",
+                      "name": "pagination",
+                      "width": "fill_container",
+                      "height": 48,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "XnBp6",
+                          "name": "pageInfo",
+                          "fill": "#666666",
+                          "content": "Показано 1-25 з 142",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "GcDan",
+          "name": "detailPage",
+          "width": "fill_container",
+          "height": 800,
+          "fill": "#F5F5F0",
+          "children": [
+            {
+              "type": "frame",
+              "id": "DDXGM",
+              "name": "sidebar",
+              "width": 250,
+              "height": "fill_container",
+              "fill": "#1B5E20",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "7MgM7",
+                  "name": "sidebarLogo",
+                  "width": "fill_container",
+                  "height": 64,
+                  "padding": [
+                    0,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "V0Y1p",
+                      "name": "logoSAT",
+                      "fill": "#FFFFFF",
+                      "content": "SAT",
+                      "fontFamily": "Inter",
+                      "fontSize": 24,
+                      "fontWeight": "800",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "0mCcB",
+                  "name": "sidebarSep1",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#2E7D32",
+                  "children": []
+                },
+                {
+                  "type": "frame",
+                  "id": "Me6s2",
+                  "name": "sidebarNav",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "width": "fill_container",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "oFZU0",
+                      "name": "navItem_0",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "fill": "#2E7D32",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "BAefb",
+                          "name": "navIcon_0",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "package",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BdgvY",
+                          "name": "navLabel_0",
+                          "fill": "#FFFFFF",
+                          "content": "Каталог майна",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WNQQ1",
+                      "name": "navItem_1",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "sHOUC",
+                          "name": "navIcon_1",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "users",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "k1xlx",
+                          "name": "navLabel_1",
+                          "fill": "#FFFFFF",
+                          "content": "Особовий склад",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BI2KU",
+                      "name": "navItem_2",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "Ij0ol",
+                          "name": "navIcon_2",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "briefcase",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "aZL44",
+                          "name": "navLabel_2",
+                          "fill": "#FFFFFF",
+                          "content": "Посади",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8tA4o",
+                      "name": "navItem_3",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "0V3M7",
+                          "name": "navIcon_3",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "tag",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KJF2c",
+                          "name": "navLabel_3",
+                          "fill": "#FFFFFF",
+                          "content": "Категорії",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qbEQx",
+                      "name": "navItem_4",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "2wC28",
+                          "name": "navIcon_4",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "upload",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Vd2xq",
+                          "name": "navLabel_4",
+                          "fill": "#FFFFFF",
+                          "content": "Імпорт",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WEudh",
+                      "name": "navItem_5",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "geSSn",
+                          "name": "navIcon_5",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "scroll-text",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "arvKa",
+                          "name": "navLabel_5",
+                          "fill": "#FFFFFF",
+                          "content": "Журнал дій",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qRi5L",
+                      "name": "navItem_6",
+                      "width": "fill_container",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "wTinu",
+                          "name": "navIcon_6",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "user-cog",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fZ9BG",
+                          "name": "navLabel_6",
+                          "fill": "#FFFFFF",
+                          "content": "Користувачі",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZbFKM",
+                  "name": "sidebarGrow",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "children": []
+                },
+                {
+                  "type": "frame",
+                  "id": "l0l6u",
+                  "name": "sidebarSep2",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#2E7D32",
+                  "children": []
+                },
+                {
+                  "type": "frame",
+                  "id": "SFf8n",
+                  "name": "sidebarUser",
+                  "width": "fill_container",
+                  "height": 60,
+                  "padding": [
+                    0,
+                    24
+                  ],
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "mrlhS",
+                      "name": "userAvIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "user",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "2C5KZ",
+                      "name": "userInfo",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Uf8F3",
+                          "name": "userName",
+                          "fill": "#FFFFFF",
+                          "content": "Адміністратор",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qrraz",
+                          "name": "userLogout",
+                          "fill": "#AAAAAA",
+                          "content": "Вийти",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zZ0YF",
+              "name": "detailContent",
+              "width": "fill_container",
+              "fill": "#F5F5F0",
+              "layout": "vertical",
+              "padding": 32,
+              "gap": 20,
+              "height": "fill_container",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "EGHYX",
+                  "name": "breadcrumb",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MMc4Y",
+                      "name": "bc1",
+                      "fill": "#1976D2",
+                      "content": "Каталог",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "400"
+                    },
+                    {
+                      "type": "text",
+                      "id": "3oBnn",
+                      "name": "bcSep",
+                      "fill": "#666666",
+                      "content": ">",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "400"
+                    },
+                    {
+                      "type": "text",
+                      "id": "cJ5gY",
+                      "name": "bc2",
+                      "fill": "#666666",
+                      "content": "Радіостанція Р-173М",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "400"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DXJms",
+                  "name": "detailTitleRow",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "6z5wl",
+                      "name": "detailTitle",
+                      "fill": "#1A1A1A",
+                      "content": "Радіостанція Р-173М",
+                      "fontFamily": "Inter",
+                      "fontSize": 24,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "A51D0",
+                      "name": "statusBadge",
+                      "fill": "#4CAF50",
+                      "cornerRadius": 4,
+                      "padding": [
+                        4,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "JGyiq",
+                          "name": "badgeText",
+                          "fill": "#FFFFFF",
+                          "content": "Справний",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "E95Rj",
+                      "name": "titleSpacer",
+                      "width": "fill_container",
+                      "children": []
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SzT4B",
+                      "name": "editBtn",
+                      "height": 36,
+                      "padding": [
+                        0,
+                        14
+                      ],
+                      "gap": 6,
+                      "cornerRadius": 6,
+                      "alignItems": "center",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#2E7D32"
+                      },
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "NZXNu",
+                          "name": "editIc",
+                          "width": 14,
+                          "height": 14,
+                          "iconFontName": "pencil",
+                          "iconFontFamily": "lucide",
+                          "fill": "#2E7D32"
+                        },
+                        {
+                          "type": "text",
+                          "id": "QbNDw",
+                          "name": "editText",
+                          "fill": "#2E7D32",
+                          "content": "Редагувати",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "aZ0Sn",
+                      "name": "transferBtn",
+                      "height": 36,
+                      "padding": [
+                        0,
+                        14
+                      ],
+                      "gap": 6,
+                      "fill": "#2E7D32",
+                      "cornerRadius": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "Vs5Jg",
+                          "name": "transIc",
+                          "width": 14,
+                          "height": 14,
+                          "iconFontName": "arrow-right-left",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "eSSYb",
+                          "name": "transText",
+                          "fill": "#FFFFFF",
+                          "content": "Передати",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vbq6U",
+                  "name": "twoCol",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "isJno",
+                      "name": "infoCard",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "padding": 20,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HKpSw",
+                          "name": "infoHdr",
+                          "fill": "#1A1A1A",
+                          "content": "Інформація",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ROgi8",
+                          "name": "infoSep",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#EEEEEE",
+                          "children": []
+                        },
+                        {
+                          "type": "frame",
+                          "id": "j6Fgo",
+                          "name": "kvSn",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "height": 36,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#F0F0F0"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "2j3dr",
+                              "name": "kvSnk",
+                              "fill": "#666666",
+                              "content": "Серійний номер",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "400"
+                            },
+                            {
+                              "type": "text",
+                              "id": "iFCoB",
+                              "name": "kvSnv",
+                              "fill": "#1A1A1A",
+                              "content": "SN-0473",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HdT1u",
+                          "name": "kvInv",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "height": 36,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#F0F0F0"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MuE4v",
+                              "name": "kvInvk",
+                              "fill": "#666666",
+                              "content": "Інвентарний",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "400"
+                            },
+                            {
+                              "type": "text",
+                              "id": "fGD7k",
+                              "name": "kvInvv",
+                              "fill": "#1A1A1A",
+                              "content": "ІН-2024-001",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "PXrDG",
+                          "name": "kvCat",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "height": 36,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#F0F0F0"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "9mKme",
+                              "name": "kvCatk",
+                              "fill": "#666666",
+                              "content": "Категорія",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "400"
+                            },
+                            {
+                              "type": "text",
+                              "id": "PHdO5",
+                              "name": "kvCatv",
+                              "fill": "#1A1A1A",
+                              "content": "Засоби зв'язку",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VdTuI",
+                          "name": "kvQty",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "height": 36,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#F0F0F0"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "muhEE",
+                              "name": "kvQtyk",
+                              "fill": "#666666",
+                              "content": "Кількість",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "400"
+                            },
+                            {
+                              "type": "text",
+                              "id": "takgC",
+                              "name": "kvQtyv",
+                              "fill": "#1A1A1A",
+                              "content": "1 шт",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eYXCM",
+                          "name": "kvSt",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "height": 36,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#F0F0F0"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qXjhY",
+                              "name": "kvStk",
+                              "fill": "#666666",
+                              "content": "Стан",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "400"
+                            },
+                            {
+                              "type": "text",
+                              "id": "9Jx0a",
+                              "name": "kvStv",
+                              "fill": "#1A1A1A",
+                              "content": "Справний",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "crP3z",
+                          "name": "tagsSep",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#EEEEEE",
+                          "children": []
+                        },
+                        {
+                          "type": "text",
+                          "id": "FSxS8",
+                          "name": "tagsLabel",
+                          "fill": "#666666",
+                          "content": "Теги",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xzhHx",
+                          "name": "tagsRow",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ST7dt",
+                              "name": "tag1",
+                              "fill": "#E3F2FD",
+                              "cornerRadius": 4,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "NqCas",
+                                  "name": "tag1t",
+                                  "fill": "#1976D2",
+                                  "content": "зв'язок",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "5ps2a",
+                              "name": "tag2",
+                              "fill": "#E3F2FD",
+                              "cornerRadius": 4,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "WcFOa",
+                                  "name": "tag2t",
+                                  "fill": "#1976D2",
+                                  "content": "КХ",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "S3125",
+                              "name": "tag3",
+                              "fill": "#E3F2FD",
+                              "cornerRadius": 4,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "7NFTv",
+                                  "name": "tag3t",
+                                  "fill": "#1976D2",
+                                  "content": "радіо",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "3fIoa",
+                          "name": "notesSep",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#EEEEEE",
+                          "children": []
+                        },
+                        {
+                          "type": "text",
+                          "id": "kFNov",
+                          "name": "notesLabel",
+                          "fill": "#666666",
+                          "content": "Примітки",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "5n2n3",
+                          "name": "notesText",
+                          "fill": "#1A1A1A",
+                          "content": "Потребує перевірки батареї до 01.03.2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tS1YR",
+                      "name": "assignCard",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "padding": 20,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "BgWC1",
+                          "name": "assignHdr",
+                          "fill": "#1A1A1A",
+                          "content": "Поточне закріплення",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LHSNH",
+                          "name": "assignSep",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#EEEEEE",
+                          "children": []
+                        },
+                        {
+                          "type": "frame",
+                          "id": "1qOvb",
+                          "name": "kvType",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "height": 36,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#F0F0F0"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ivzwz",
+                              "name": "kvTypek",
+                              "fill": "#666666",
+                              "content": "Тип",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "400"
+                            },
+                            {
+                              "type": "text",
+                              "id": "I3YHp",
+                              "name": "kvTypev",
+                              "fill": "#1A1A1A",
+                              "content": "Особа",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RsDRF",
+                          "name": "kvAssign",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "height": 36,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#F0F0F0"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "8Usk9",
+                              "name": "kvAssignk",
+                              "fill": "#666666",
+                              "content": "Закріплено за",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "400"
+                            },
+                            {
+                              "type": "text",
+                              "id": "xx6vq",
+                              "name": "kvAssignv",
+                              "fill": "#1A1A1A",
+                              "content": "ст. сержант Петренко Олександр Іванович",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "A7wmg",
+                          "name": "kvDate",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "height": 36,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#F0F0F0"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "evVIf",
+                              "name": "kvDatek",
+                              "fill": "#666666",
+                              "content": "Дата",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "400"
+                            },
+                            {
+                              "type": "text",
+                              "id": "lipG4",
+                              "name": "kvDatev",
+                              "fill": "#1A1A1A",
+                              "content": "15.01.2026",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VPCgm",
+                          "name": "assignNoteSep",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "#EEEEEE",
+                          "children": []
+                        },
+                        {
+                          "type": "text",
+                          "id": "esaEC",
+                          "name": "assignNoteL",
+                          "fill": "#666666",
+                          "content": "Підстава",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "YR57W",
+                          "name": "assignNoteV",
+                          "fill": "#1A1A1A",
+                          "content": "Видано за наказом №42",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "C6BwV",
+                  "name": "historyCard",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 8,
+                  "padding": 20,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "hH9Wr",
+                      "name": "histHdr",
+                      "fill": "#1A1A1A",
+                      "content": "Історія передач",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HJ7H8",
+                      "name": "histSep",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "#EEEEEE",
+                      "children": []
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iZIXJ",
+                      "name": "h1",
+                      "width": "fill_container",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "height": 36,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OOiBf",
+                          "name": "h1dot",
+                          "width": 10,
+                          "height": 10,
+                          "fill": "#2E7D32",
+                          "cornerRadius": 5,
+                          "children": []
+                        },
+                        {
+                          "type": "text",
+                          "id": "LqahA",
+                          "name": "h1d",
+                          "fill": "#666666",
+                          "content": "15.01.2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AkEJl",
+                          "name": "h1sep",
+                          "fill": "#666666",
+                          "content": "—",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cY0as",
+                          "name": "h1desc",
+                          "fill": "#1A1A1A",
+                          "content": "Передано ст. сержант Петренко О.І. (оператор: Адміністратор)",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "z6NcE",
+                      "name": "h2",
+                      "width": "fill_container",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "height": 36,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Gz5K3",
+                          "name": "h2dot",
+                          "width": 10,
+                          "height": 10,
+                          "fill": "#2E7D32",
+                          "cornerRadius": 5,
+                          "children": []
+                        },
+                        {
+                          "type": "text",
+                          "id": "jNMOC",
+                          "name": "h2d",
+                          "fill": "#666666",
+                          "content": "10.12.2025",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "rAgBB",
+                          "name": "h2sep",
+                          "fill": "#666666",
+                          "content": "—",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DplT7",
+                          "name": "h2desc",
+                          "fill": "#1A1A1A",
+                          "content": "Повернуто зі складу",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y4nAu",
+                      "name": "h3",
+                      "width": "fill_container",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "height": 36,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "dTSWu",
+                          "name": "h3dot",
+                          "width": 10,
+                          "height": 10,
+                          "fill": "#2E7D32",
+                          "cornerRadius": 5,
+                          "children": []
+                        },
+                        {
+                          "type": "text",
+                          "id": "Fa4Q4",
+                          "name": "h3d",
+                          "fill": "#666666",
+                          "content": "01.11.2025",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "caT3U",
+                          "name": "h3sep",
+                          "fill": "#666666",
+                          "content": "—",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "4DuPY",
+                          "name": "h3desc",
+                          "fill": "#1A1A1A",
+                          "content": "Передано мол. сержант Коваль Д.В.",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
